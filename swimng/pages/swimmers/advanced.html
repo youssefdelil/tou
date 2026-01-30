@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المستوى المتقدم | تعلم السباحة</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../../index.html" class="nav-logo"><span>🏊</span> تعلم السباحة</a>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="../../index.html" class="nav-link">الرئيسية</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link active">قسم السباحين ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="beginner.html" class="dropdown-item">🟢 المبتدئ</a></li>
+                        <li><a href="intermediate.html" class="dropdown-item">🟡 المتوسط</a></li>
+                        <li><a href="advanced.html" class="dropdown-item">🔴 المتقدم</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="nav-toggle" onclick="document.getElementById('navMenu').classList.toggle('active')">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header" style="background: linear-gradient(135deg, #e91e63, #c2185b);">
+        <div class="container">
+            <nav class="breadcrumb"><a href="../../index.html">الرئيسية</a> <span>›</span> <span>المستوى المتقدم</span>
+            </nav>
+            <h1>🔴 المستوى المتقدم</h1>
+            <p>إتقان أساليب السباحة الأربعة الرئيسية</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>🏊 أساليب السباحة الأربعة</h2>
+                <p>اختر الأسلوب الذي تريد تعلمه وابدأ رحلتك نحو الاحتراف</p>
+            </div>
+
+            <div class="category-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <!-- Freestyle -->
+                <div class="category-card" id="freestyle">
+                    <img src="../../images/anime_freestyle.png" alt="السباحة الحرة"
+                        style="width:100%; height:200px; object-fit:cover; border-radius:16px; margin-bottom:1rem;">
+                    <h3>🏊 السباحة الحرة (Freestyle)</h3>
+                    <p><strong>الأسرع والأكثر شيوعاً</strong> - مثالية للمسافات الطويلة</p>
+                    <ul style="list-style: none; padding: 0; margin: 1rem 0;">
+                        <li style="padding: 0.5rem 0;">✓ حركة ذراعين متناوبة</li>
+                        <li style="padding: 0.5rem 0;">✓ رفسات Flutter Kick</li>
+                        <li style="padding: 0.5rem 0;">✓ تنفس جانبي</li>
+                    </ul>
+                    <a href="freestyle.html" class="btn btn-primary" style="width:100%;">تعلم الآن</a>
+                </div>
+
+                <!-- Backstroke -->
+                <div class="category-card" id="backstroke">
+                    <img src="../../images/anime_backstroke.png" alt="سباحة الظهر"
+                        style="width:100%; height:200px; object-fit:cover; border-radius:16px; margin-bottom:1rem;">
+                    <h3>🔙 سباحة الظهر (Backstroke)</h3>
+                    <p><strong>الأريح للتنفس</strong> - وجهك فوق الماء دائماً</p>
+                    <ul style="list-style: none; padding: 0; margin: 1rem 0;">
+                        <li style="padding: 0.5rem 0;">✓ استلقاء على الظهر</li>
+                        <li style="padding: 0.5rem 0;">✓ ذراعين متناوبتين</li>
+                        <li style="padding: 0.5rem 0;">✓ تنفس حر ومريح</li>
+                    </ul>
+                    <a href="#backstroke-details" class="btn btn-primary" style="width:100%;">تعلم الآن</a>
+                </div>
+
+                <!-- Breaststroke -->
+                <div class="category-card" id="breaststroke">
+                    <img src="../../images/anime_breaststroke.png" alt="سباحة الصدر"
+                        style="width:100%; height:200px; object-fit:cover; border-radius:16px; margin-bottom:1rem;">
+                    <h3>🐸 سباحة الصدر (Breaststroke)</h3>
+                    <p><strong>الأقدم تاريخياً</strong> - مثالية للسباحة الترفيهية</p>
+                    <ul style="list-style: none; padding: 0; margin: 1rem 0;">
+                        <li style="padding: 0.5rem 0;">✓ حركة ذراعين متماثلة</li>
+                        <li style="padding: 0.5rem 0;">✓ رفسة الضفدع</li>
+                        <li style="padding: 0.5rem 0;">✓ تنفس أمامي</li>
+                    </ul>
+                    <a href="#breaststroke-details" class="btn btn-primary" style="width:100%;">تعلم الآن</a>
+                </div>
+
+                <!-- Butterfly -->
+                <div class="category-card" id="butterfly">
+                    <img src="../../images/anime_butterfly.png" alt="سباحة الفراشة"
+                        style="width:100%; height:200px; object-fit:cover; border-radius:16px; margin-bottom:1rem;">
+                    <h3>🦋 سباحة الفراشة (Butterfly)</h3>
+                    <p><strong>الأقوى والأجمل</strong> - تحتاج قوة ومرونة عالية</p>
+                    <ul style="list-style: none; padding: 0; margin: 1rem 0;">
+                        <li style="padding: 0.5rem 0;">✓ ذراعين متزامنتين</li>
+                        <li style="padding: 0.5rem 0;">✓ رفسة الدلفين</li>
+                        <li style="padding: 0.5rem 0;">✓ موجة الجسم</li>
+                    </ul>
+                    <a href="#butterfly-details" class="btn btn-primary" style="width:100%;">تعلم الآن</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Backstroke Details -->
+    <section class="content-section" id="backstroke-details"
+        style="background: linear-gradient(135deg, #f8f9fa, #fff);">
+        <div class="container">
+            <div class="content-grid">
+                <div>
+                    <h2>🔙 تقنية سباحة الظهر</h2>
+                    <p>سباحة الظهر هي الأسلوب الوحيد الذي تسبح فيه على ظهرك، مما يجعل التنفس سهلاً.</p>
+                    <h3 class="mb-2">الخطوات الأساسية:</h3>
+                    <ol style="padding-right: 1.25rem;">
+                        <li style="padding: 0.5rem 0;"><strong>الوضعية:</strong> استلقِ على ظهرك، ارفع وركيك</li>
+                        <li style="padding: 0.5rem 0;"><strong>الذراعان:</strong> تناوب بين الذراعين، دخول باليد الصغيرة
+                            أولاً</li>
+                        <li style="padding: 0.5rem 0;"><strong>الرفسات:</strong> Flutter kick مع الحفاظ على القدمين تحت
+                            الماء</li>
+                        <li style="padding: 0.5rem 0;"><strong>الرأس:</strong> ثابت، انظر للأعلى مباشرة</li>
+                    </ol>
+                </div>
+                <div><img src="../../images/backstroke_technique.png" alt="سباحة الظهر"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Breaststroke Details -->
+    <section class="content-section" id="breaststroke-details">
+        <div class="container">
+            <div class="content-grid reverse">
+                <div><img src="../../images/breaststroke_technique.png" alt="سباحة الصدر"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);"></div>
+                <div>
+                    <h2>🐸 تقنية سباحة الصدر</h2>
+                    <p>أقدم أساليب السباحة ومثالية للسباحة الهادئة والترفيهية.</p>
+                    <h3 class="mb-2">الخطوات الأساسية:</h3>
+                    <ol style="padding-right: 1.25rem;">
+                        <li style="padding: 0.5rem 0;"><strong>الانزلاق:</strong> ابدأ بوضعية الانزلاق الممتدة</li>
+                        <li style="padding: 0.5rem 0;"><strong>السحب:</strong> اسحب الذراعين للخارج ثم للداخل</li>
+                        <li style="padding: 0.5rem 0;"><strong>التنفس:</strong> ارفع رأسك للتنفس أثناء السحب</li>
+                        <li style="padding: 0.5rem 0;"><strong>الرفسة:</strong> رفسة الضفدع - اثنِ الركبتين ثم ادفع
+                            للخلف</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Butterfly Details -->
+    <section class="content-section" id="butterfly-details" style="background: linear-gradient(135deg, #f8f9fa, #fff);">
+        <div class="container">
+            <div class="content-grid">
+                <div>
+                    <h2>🦋 تقنية سباحة الفراشة</h2>
+                    <p>أصعب الأساليب لكنها الأجمل! تحتاج قوة ومرونة وتنسيق عالٍ.</p>
+                    <h3 class="mb-2">الخطوات الأساسية:</h3>
+                    <ol style="padding-right: 1.25rem;">
+                        <li style="padding: 0.5rem 0;"><strong>الذراعان:</strong> حركة متزامنة - كلتا اليدين معاً</li>
+                        <li style="padding: 0.5rem 0;"><strong>موجة الجسم:</strong> حركة تموجية من الصدر للقدمين</li>
+                        <li style="padding: 0.5rem 0;"><strong>رفسة الدلفين:</strong> القدمان معاً، حركة موجية</li>
+                        <li style="padding: 0.5rem 0;"><strong>التنفس:</strong> ارفع رأسك للأمام عند الاسترداد</li>
+                    </ol>
+                    <div class="warning-box">
+                        <h4>⚠️ تحذير</h4>
+                        <p>سباحة الفراشة تتطلب لياقة عالية. تأكد من إتقان الأساليب الأخرى أولاً!</p>
+                    </div>
+                </div>
+                <div><img src="../../images/butterfly_technique.png" alt="سباحة الفراشة"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>🏊 تعلم السباحة - السلامة أولاً ❤️</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

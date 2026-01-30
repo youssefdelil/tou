@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAMA | لوحة التحكم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="admin-body">
+    <div class="lang-selector" id="langSelector">
+        <button class="lang-btn active" data-lang="ar">عربي</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="fr">FR</button>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo"><span class="logo-text">MAMA</span></a>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active" data-section="dashboard">📊 <span data-i18n="nav-dashboard">لوحة
+                    القيادة</span></a>
+            <a href="#" class="nav-item" data-section="orders">🛒 <span data-i18n="nav-orders">الطلبات</span> <span
+                    class="badge" id="ordersBadge">0</span></a>
+            <a href="#" class="nav-item" data-section="products">📦 <span data-i18n="nav-products">المنتجات</span></a>
+            <a href="#" class="nav-item" data-section="add-product">➕ <span data-i18n="nav-add">إضافة منتج</span></a>
+            <a href="#" class="nav-item" data-section="settings">⚙️ <span data-i18n="nav-settings">الإعدادات</span></a>
+        </nav>
+        <a href="index.html" class="back-link">← <span data-i18n="back-store">العودة للمتجر</span></a>
+    </aside>
+
+    <main class="admin-main">
+        <header class="admin-header">
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <h1 id="pageTitle" data-i18n="nav-dashboard">لوحة القيادة</h1>
+            <div class="notification-bell" id="notificationBell">🔔<span class="notif-badge" id="notifBadge">0</span>
+            </div>
+        </header>
+
+        <!-- Dashboard -->
+        <section class="section active" id="dashboard-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📦</div>
+                    <div class="stat-value" id="totalProducts">0</div>
+                    <div class="stat-label" data-i18n="total-products">المنتجات</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🛒</div>
+                    <div class="stat-value" id="totalOrders">0</div>
+                    <div class="stat-label" data-i18n="total-orders">الطلبات</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🆕</div>
+                    <div class="stat-value" id="newOrders">0</div>
+                    <div class="stat-label" data-i18n="new-orders">طلبات جديدة</div>
+                </div>
+            </div>
+            <div class="recent-section">
+                <h3 data-i18n="recent-orders">أحدث الطلبات</h3>
+                <div id="recentOrdersList" class="orders-list"></div>
+            </div>
+        </section>
+
+        <!-- Orders -->
+        <section class="section" id="orders-section">
+            <div class="orders-list" id="allOrdersList"></div>
+            <div class="empty-state" id="ordersEmpty">
+                <p data-i18n="no-orders">لا توجد طلبات</p>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section class="section" id="products-section">
+            <div class="products-grid" id="adminProductsGrid"></div>
+            <div class="empty-state" id="productsEmpty">
+                <p data-i18n="no-products">لا توجد منتجات</p>
+            </div>
+        </section>
+
+        <!-- Add Product -->
+        <section class="section" id="add-product-section">
+            <form id="productForm" class="product-form">
+                <input type="hidden" id="productId">
+                <div class="form-group"><label data-i18n="name-ar">الاسم (عربي)</label><input type="text" id="nameAr"
+                        required></div>
+                <div class="form-group"><label data-i18n="name-en">الاسم (إنجليزي)</label><input type="text" id="nameEn"
+                        required></div>
+                <div class="form-group"><label data-i18n="name-fr">الاسم (فرنسي)</label><input type="text" id="nameFr"
+                        required></div>
+                <div class="form-group"><label data-i18n="desc-ar">الوصف (عربي)</label><textarea id="descAr"></textarea>
+                </div>
+                <div class="form-group"><label data-i18n="price">السعر</label><input type="number" id="price" required>
+                </div>
+                <div class="form-group"><label data-i18n="category">الفئة</label><select id="category">
+                        <option value="women">نساء</option>
+                        <option value="men">رجال</option>
+                        <option value="kids">أطفال</option>
+                    </select></div>
+                <div class="form-group"><label data-i18n="sizes">المقاسات</label>
+                    <div class="sizes-check"><label><input type="checkbox" value="XS">XS</label><label><input
+                                type="checkbox" value="S">S</label><label><input type="checkbox"
+                                value="M">M</label><label><input type="checkbox" value="L">L</label><label><input
+                                type="checkbox" value="XL">XL</label></div>
+                </div>
+                <div class="form-group"><label data-i18n="image">الصورة</label><input type="file" id="productImage"
+                        accept="image/*">
+                    <div class="preview" id="imagePreview"></div>
+                </div>
+                <button type="submit" class="btn-primary" data-i18n="save">حفظ المنتج</button>
+            </form>
+        </section>
+
+        <!-- Settings -->
+        <section class="section" id="settings-section">
+            <form id="settingsForm" class="settings-form">
+                <div class="form-group"><label data-i18n="whatsapp">رقم واتساب</label><input type="tel"
+                        id="whatsappNumber" placeholder="+213XXXXXXXXX"></div>
+                <div class="form-group"><label data-i18n="currency">العملة</label><select id="currency">
+                        <option value="DZD">DZD</option>
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                    </select></div>
+                <button type="submit" class="btn-primary" data-i18n="save-settings">حفظ</button>
+            </form>
+        </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="js/translations.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

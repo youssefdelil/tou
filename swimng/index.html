@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="موقع تعليمي شامل للسباحة - تعلم تقنيات السباحة ومنهجيات التدريب للجميع">
+    <title>تعلم السباحة | موقع تعليمي شامل للسباحة</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span>🏊</span>
+                تعلم السباحة
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">الرئيسية</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">قسم السباحين ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="pages/swimmers/beginner.html" class="dropdown-item">🟢 المستوى المبتدئ</a></li>
+                        <li><a href="pages/swimmers/intermediate.html" class="dropdown-item">🟡 المستوى المتوسط</a></li>
+                        <li><a href="pages/swimmers/advanced.html" class="dropdown-item">🔴 المستوى المتقدم</a></li>
+                        <li><a href="pages/swimmers/freestyle.html" class="dropdown-item">🏊 السباحة الحرة</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">قسم المدربين ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="pages/coaches/toddlers.html" class="dropdown-item">👶 الأطفال (3-6 سنوات)</a></li>
+                        <li><a href="pages/coaches/youth.html" class="dropdown-item">🧒 الشباب (7-15 سنة)</a></li>
+                        <li><a href="pages/coaches/adults.html" class="dropdown-item">👨 البالغين (18+ سنة)</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">صندوق الأدوات ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="pages/toolkit/class-planning.html" class="dropdown-item">📋 تخطيط الحصص</a></li>
+                        <li><a href="pages/toolkit/body-language.html" class="dropdown-item">🤝 لغة الجسد</a></li>
+                        <li><a href="pages/toolkit/first-aid.html" class="dropdown-item">🩹 الإسعافات الأولية</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <div class="nav-toggle" id="navToggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>تعلم السباحة بأسلوب احترافي</h1>
+                    <p>
+                        مرحباً بك في موقعنا التعليمي الشامل للسباحة. سواء كنت سباحاً مبتدئاً
+                        يريد التغلب على الخوف من الماء، أو مدرباً يبحث عن أفضل الطرق التدريبية
+                        - نحن هنا لمساعدتك في رحلتك المائية.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="pages/swimmers/beginner.html" class="btn btn-primary">
+                            🏊 ابدأ التعلم الآن
+                        </a>
+                        <a href="pages/coaches/toddlers.html" class="btn btn-secondary">
+                            👨‍🏫 للمدربين
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/anime_hero.png" alt="سباح أنمي في المسبح" class="hero-img"
+                        style="width: 100%; max-width: 550px; border-radius: 20px; box-shadow: 0 25px 60px rgba(0, 119, 182, 0.4);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety First Section -->
+    <section class="safety-section" id="safety">
+        <div class="container">
+            <div class="safety-content">
+                <div class="safety-icon-container">
+                    <img src="images/anime_safety.png" alt="السلامة المائية"
+                        style="width: 200px; border-radius: 20px; box-shadow: 0 15px 40px rgba(255, 214, 10, 0.4);">
+                </div>
+                <div class="safety-text">
+                    <h2>⚠️ السلامة أولاً - قواعد ذهبية</h2>
+                    <p>
+                        السلامة في الماء ليست خياراً، بل هي أساس كل نشاط سباحة.
+                        اتبع هذه القواعد دائماً لحماية نفسك والآخرين.
+                    </p>
+                    <ul class="safety-list">
+                        <li>لا تسبح أبداً بمفردك - وجود شخص آخر ضروري</li>
+                        <li>تعلم الإسعافات الأولية وإنعاش القلب والرئتين</li>
+                        <li>اعرف عمق المسبح قبل القفز أو الغوص</li>
+                        <li>لا تسبح أثناء العواصف الرعدية أو الأمطار الغزيرة</li>
+                        <li>راقب الأطفال باستمرار - المسافة الآمنة ذراع واحدة</li>
+                        <li>تجنب السباحة بعد الأكل مباشرة (انتظر 30 دقيقة)</li>
+                        <li>استخدم أدوات الطفو المناسبة للمبتدئين</li>
+                        <li>تعلم إشارات الاستغاثة وكيفية طلب المساعدة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Swimmers Section -->
+    <section class="section" id="swimmers">
+        <div class="container">
+            <div class="section-header">
+                <h2>🏊 قسم السباحين</h2>
+                <p>
+                    ابدأ رحلتك في عالم السباحة من الصفر وحتى الاحتراف.
+                    مستويات متدرجة مصممة لتناسب جميع الأعمار والقدرات.
+                </p>
+            </div>
+
+            <div class="category-grid">
+                <!-- Beginner Card -->
+                <div class="category-card">
+                    <img src="images/anime_floating_back.png" alt="تقنية الطفو"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 1.5rem;">
+                    <div class="category-icon">🟢</div>
+                    <h3>المستوى المبتدئ</h3>
+                    <p>
+                        للمبتدئين تماماً - تعلم أساسيات التعامل مع الماء
+                        والتغلب على الخوف وبناء الثقة.
+                    </p>
+                    <ul class="category-links">
+                        <li><a href="pages/swimmers/beginner.html#fear">🧠 إدارة الخوف من الماء</a></li>
+                        <li><a href="pages/swimmers/beginner.html#breathing">💨 التنفس وعمل الفقاعات</a></li>
+                        <li><a href="pages/swimmers/beginner.html#floating">🌊 الطفو (أمامي/خلفي)</a></li>
+                    </ul>
+                </div>
+
+                <!-- Intermediate Card -->
+                <div class="category-card">
+                    <img src="images/anime_gliding.png" alt="تقنية الانزلاق"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 1.5rem;">
+                    <div class="category-icon">🟡</div>
+                    <h3>المستوى المتوسط</h3>
+                    <p>
+                        بعد إتقان الأساسيات، حان وقت تعلم الحركات
+                        والتنسيق بين أجزاء الجسم المختلفة.
+                    </p>
+                    <ul class="category-links">
+                        <li><a href="pages/swimmers/intermediate.html#gliding">🚀 الانزلاق في الماء</a></li>
+                        <li><a href="pages/swimmers/intermediate.html#kicks">🦵 الرفسات (Flutter Kicks)</a></li>
+                        <li><a href="pages/swimmers/intermediate.html#arms">💪 تنسيق حركة الذراعين</a></li>
+                    </ul>
+                </div>
+
+                <!-- Advanced Card -->
+                <div class="category-card">
+                    <img src="images/anime_butterfly.png" alt="سباحة الفراشة"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 1.5rem;">
+                    <div class="category-icon">🔴</div>
+                    <h3>المستوى المتقدم</h3>
+                    <p>
+                        إتقان أساليب السباحة الأربعة الرئيسية
+                        والتقنيات المتقدمة للمحترفين.
+                    </p>
+                    <ul class="category-links">
+                        <li><a href="pages/swimmers/freestyle.html">🏊 السباحة الحرة (Freestyle)</a></li>
+                        <li><a href="pages/swimmers/advanced.html#backstroke">🔙 سباحة الظهر (Backstroke)</a></li>
+                        <li><a href="pages/swimmers/advanced.html#breaststroke">🐸 سباحة الصدر (Breaststroke)</a></li>
+                        <li><a href="pages/swimmers/advanced.html#butterfly">🦋 سباحة الفراشة (Butterfly)</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coaches Section -->
+    <section class="section" id="coaches" style="background: linear-gradient(135deg, #f8f9fa, #ffffff);">
+        <div class="container">
+            <div class="section-header">
+                <h2>👨‍🏫 قسم المدربين</h2>
+                <p>
+                    منهجيات تدريب مصممة خصيصاً لكل فئة عمرية.
+                    تعلم كيف تكون مدرباً فعالاً ومؤثراً.
+                </p>
+            </div>
+
+            <div class="category-grid">
+                <!-- Toddlers Card -->
+                <div class="category-card">
+                    <img src="images/anime_child.png" alt="تعليم الأطفال السباحة"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 1.5rem;">
+                    <div class="category-icon">👶</div>
+                    <h3>تدريب الأطفال (3-6 سنوات)</h3>
+                    <p>
+                        التعلم من خلال اللعب والتشجيع. بناء علاقة إيجابية
+                        مع الماء منذ السنوات الأولى.
+                    </p>
+                    <ul class="category-links">
+                        <li><a href="pages/coaches/toddlers.html#games">🎮 التعلم القائم على الألعاب</a></li>
+                        <li><a href="pages/coaches/toddlers.html#emotional">❤️ الدعم العاطفي والتشجيع</a></li>
+                        <li><a href="pages/coaches/toddlers.html#safety">🛡️ السلامة مع الصغار</a></li>
+                    </ul>
+                </div>
+
+                <!-- Youth Card -->
+                <div class="category-card">
+                    <img src="images/anime_coach.png" alt="تدريب الشباب"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 1.5rem;">
+                    <div class="category-icon">🧒</div>
+                    <h3>تدريب الشباب (7-15 سنة)</h3>
+                    <p>
+                        تطوير المهارات التقنية واللياقة البدنية
+                        مع الحفاظ على التحفيز والمتعة.
+                    </p>
+                    <ul class="category-links">
+                        <li><a href="pages/coaches/youth.html#technique">🎯 تصحيح التقنيات</a></li>
+                        <li><a href="pages/coaches/youth.html#fitness">💪 تطوير اللياقة البدنية</a></li>
+                        <li><a href="pages/coaches/youth.html#motivation">🏆 التحفيز والمنافسة</a></li>
+                    </ul>
+                </div>
+
+                <!-- Adults Card -->
+                <div class="category-card">
+                    <img src="images/anime_adult.png" alt="تعليم البالغين السباحة"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 1.5rem;">
+                    <div class="category-icon">👨</div>
+                    <h3>تدريب البالغين (18+ سنة)</h3>
+                    <p>
+                        مناهج تناسب العقل الناضج والتغلب على
+                        المخاوف المتراكمة من الماء.
+                    </p>
+                    <ul class="category-links">
+                        <li><a href="pages/coaches/adults.html#logical">🧠 التفسير المنطقي والعلمي</a></li>
+                        <li><a href="pages/coaches/adults.html#phobia">😰 التغلب على فوبيا الماء</a></li>
+                        <li><a href="pages/coaches/adults.html#progress">📈 قياس التقدم والأهداف</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strokes Gallery Section -->
+    <section class="section" id="strokes-gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>🎯 أساليب السباحة الأربعة</h2>
+                <p>اكتشف تقنيات السباحة الرئيسية واختر ما يناسبك</p>
+            </div>
+
+            <div class="strokes-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem;">
+                <a href="pages/swimmers/freestyle.html" class="stroke-card"
+                    style="position: relative; overflow: hidden; border-radius: 20px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <img src="images/anime_freestyle.png" alt="السباحة الحرة"
+                        style="width: 100%; height: 250px; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); padding: 2rem 1rem 1rem; color: white;">
+                        <h3 style="color: white; margin: 0; font-size: 1.1rem;">🏊 السباحة الحرة</h3>
+                        <p style="margin: 0.5rem 0 0; font-size: 0.9rem; opacity: 0.9;">Freestyle - الأسرع والأكثر
+                            شيوعاً</p>
+                    </div>
+                </a>
+
+                <a href="pages/swimmers/advanced.html#backstroke" class="stroke-card"
+                    style="position: relative; overflow: hidden; border-radius: 20px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <img src="images/anime_backstroke.png" alt="سباحة الظهر"
+                        style="width: 100%; height: 250px; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); padding: 2rem 1rem 1rem; color: white;">
+                        <h3 style="color: white; margin: 0; font-size: 1.1rem;">🔙 سباحة الظهر</h3>
+                        <p style="margin: 0.5rem 0 0; font-size: 0.9rem; opacity: 0.9;">Backstroke - الأريح للتنفس</p>
+                    </div>
+                </a>
+
+                <a href="pages/swimmers/advanced.html#breaststroke" class="stroke-card"
+                    style="position: relative; overflow: hidden; border-radius: 20px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <img src="images/anime_breaststroke.png" alt="سباحة الصدر"
+                        style="width: 100%; height: 250px; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); padding: 2rem 1rem 1rem; color: white;">
+                        <h3 style="color: white; margin: 0; font-size: 1.1rem;">🐸 سباحة الصدر</h3>
+                        <p style="margin: 0.5rem 0 0; font-size: 0.9rem; opacity: 0.9;">Breaststroke - الأقدم تاريخياً
+                        </p>
+                    </div>
+                </a>
+
+                <a href="pages/swimmers/advanced.html#butterfly" class="stroke-card"
+                    style="position: relative; overflow: hidden; border-radius: 20px; box-shadow: var(--shadow); transition: var(--transition);">
+                    <img src="images/anime_butterfly.png" alt="سباحة الفراشة"
+                        style="width: 100%; height: 250px; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); padding: 2rem 1rem 1rem; color: white;">
+                        <h3 style="color: white; margin: 0; font-size: 1.1rem;">🦋 سباحة الفراشة</h3>
+                        <p style="margin: 0.5rem 0 0; font-size: 0.9rem; opacity: 0.9;">Butterfly - الأقوى والأجمل</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coach's Toolkit Section -->
+    <section class="section" id="toolkit"
+        style="background: linear-gradient(135deg, var(--primary-dark), var(--primary));">
+        <div class="container">
+            <div class="section-header">
+                <h2 style="color: white;">🧰 صندوق أدوات المدرب</h2>
+                <p style="color: rgba(255,255,255,0.9);">
+                    أدوات ومهارات أساسية لكل مدرب سباحة ناجح.
+                    من التخطيط إلى التنفيذ وحتى حالات الطوارئ.
+                </p>
+            </div>
+
+            <div class="category-grid">
+                <div class="category-card" style="background: rgba(255,255,255,0.95);">
+                    <div class="category-icon">📋</div>
+                    <h3>تخطيط الحصص</h3>
+                    <p>
+                        كيفية بناء حصة تدريبية فعالة من البداية
+                        للنهاية مع أهداف واضحة ومحددة.
+                    </p>
+                    <a href="pages/toolkit/class-planning.html" class="btn btn-primary"
+                        style="margin-top: 1rem; width: 100%;">
+                        📋 ابدأ التخطيط
+                    </a>
+                </div>
+
+                <div class="category-card" style="background: rgba(255,255,255,0.95);">
+                    <div class="category-icon">🤝</div>
+                    <h3>لغة الجسد</h3>
+                    <p>
+                        التواصل غير اللفظي مع السباحين،
+                        وكيفية إيصال التعليمات بوضوح وفعالية.
+                    </p>
+                    <a href="pages/toolkit/body-language.html" class="btn btn-primary"
+                        style="margin-top: 1rem; width: 100%;">
+                        🤝 تعلم المزيد
+                    </a>
+                </div>
+
+                <div class="category-card" style="background: rgba(255,255,255,0.95);">
+                    <div class="category-icon">🩹</div>
+                    <h3>الإسعافات الأولية</h3>
+                    <p>
+                        أساسيات الإسعافات الأولية والتعامل
+                        مع حالات الطوارئ في البيئة المائية.
+                    </p>
+                    <a href="pages/toolkit/first-aid.html" class="btn btn-accent"
+                        style="margin-top: 1rem; width: 100%;">
+                        ⚠️ معلومات حيوية
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section" style="background: var(--white);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; text-align: center;">
+                <div style="padding: 2rem;">
+                    <div style="font-size: 3rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem;">4
+                    </div>
+                    <div style="font-size: 1.1rem; color: var(--text-muted);">أساليب سباحة</div>
+                </div>
+                <div style="padding: 2rem;">
+                    <div style="font-size: 3rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem;">3
+                    </div>
+                    <div style="font-size: 1.1rem; color: var(--text-muted);">مستويات تعليمية</div>
+                </div>
+                <div style="padding: 2rem;">
+                    <div style="font-size: 3rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem;">3
+                    </div>
+                    <div style="font-size: 1.1rem; color: var(--text-muted);">فئات عمرية للتدريب</div>
+                </div>
+                <div style="padding: 2rem;">
+                    <div style="font-size: 3rem; font-weight: 800; color: var(--accent); margin-bottom: 0.5rem;">∞</div>
+                    <div style="font-size: 1.1rem; color: var(--text-muted);">محتوى تعليمي مجاني</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>🏊 تعلم السباحة</h4>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 1rem;">
+                        موقع تعليمي غير ربحي مخصص لنشر ثقافة
+                        السباحة والسلامة المائية للجميع.
+                    </p>
+                    <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                        <a href="#"
+                            style="width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">📧</a>
+                        <a href="#"
+                            style="width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">📱</a>
+                        <a href="#"
+                            style="width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">🌐</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>قسم السباحين</h4>
+                    <ul class="footer-links">
+                        <li><a href="pages/swimmers/beginner.html">المستوى المبتدئ</a></li>
+                        <li><a href="pages/swimmers/intermediate.html">المستوى المتوسط</a></li>
+                        <li><a href="pages/swimmers/advanced.html">المستوى المتقدم</a></li>
+                        <li><a href="pages/swimmers/freestyle.html">السباحة الحرة</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>قسم المدربين</h4>
+                    <ul class="footer-links">
+                        <li><a href="pages/coaches/toddlers.html">تدريب الأطفال (3-6)</a></li>
+                        <li><a href="pages/coaches/youth.html">تدريب الشباب (7-15)</a></li>
+                        <li><a href="pages/coaches/adults.html">تدريب البالغين (18+)</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>صندوق الأدوات</h4>
+                    <ul class="footer-links">
+                        <li><a href="pages/toolkit/class-planning.html">تخطيط الحصص</a></li>
+                        <li><a href="pages/toolkit/body-language.html">لغة الجسد</a></li>
+                        <li><a href="pages/toolkit/first-aid.html">الإسعافات الأولية</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    🏊 موقع تعلم السباحة - مشروع تعليمي غير ربحي
+                    <br>
+                    السلامة أولاً - تعلم بأمان، سبح بثقة ❤️
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function (e) {
+            const navMenu = document.getElementById('navMenu');
+            const navToggle = document.getElementById('navToggle');
+
+            if (!navMenu.contains(e.target) && !navToggle.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Add hover effect to stroke cards
+        document.querySelectorAll('.stroke-card').forEach(card => {
+            card.addEventListener('mouseenter', function () {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            card.addEventListener('mouseleave', function () {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+    </script>
+</body>
+
+</html>

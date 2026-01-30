@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تعلم تقنيات السباحة الحرة (Freestyle) خطوة بخطوة مع صور توضيحية شاملة">
+    <title>السباحة الحرة (Freestyle) | تعلم السباحة</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../../index.html" class="nav-logo">
+                <span>🏊</span>
+                تعلم السباحة
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="../../index.html" class="nav-link">الرئيسية</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link active">قسم السباحين ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="beginner.html" class="dropdown-item">🟢 المستوى المبتدئ</a></li>
+                        <li><a href="intermediate.html" class="dropdown-item">🟡 المستوى المتوسط</a></li>
+                        <li><a href="advanced.html" class="dropdown-item">🔴 المستوى المتقدم</a></li>
+                        <li><a href="freestyle.html" class="dropdown-item">🏊 السباحة الحرة</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">قسم المدربين ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../coaches/toddlers.html" class="dropdown-item">👶 الأطفال (3-6 سنوات)</a></li>
+                        <li><a href="../coaches/youth.html" class="dropdown-item">🧒 الشباب (7-15 سنة)</a></li>
+                        <li><a href="../coaches/adults.html" class="dropdown-item">👨 البالغين (18+ سنة)</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">صندوق الأدوات ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../toolkit/class-planning.html" class="dropdown-item">📋 تخطيط الحصص</a></li>
+                        <li><a href="../toolkit/body-language.html" class="dropdown-item">🤝 لغة الجسد</a></li>
+                        <li><a href="../toolkit/first-aid.html" class="dropdown-item">🩹 الإسعافات الأولية</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <div class="nav-toggle" id="navToggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="../../index.html">الرئيسية</a>
+                <span>›</span>
+                <a href="advanced.html">المستوى المتقدم</a>
+                <span>›</span>
+                <span>السباحة الحرة</span>
+            </nav>
+            <h1>🏊 السباحة الحرة (Freestyle)</h1>
+            <p>
+                أسرع أساليب السباحة وأكثرها شيوعاً. تعلم التقنية الصحيحة
+                خطوة بخطوة مع صور توضيحية مفصلة.
+            </p>
+        </div>
+    </header>
+
+    <!-- Introduction Section -->
+    <section class="content-section">
+        <div class="container">
+            <div class="content-grid">
+                <div>
+                    <h2>ما هي السباحة الحرة؟</h2>
+                    <p class="mb-3">
+                        السباحة الحرة (Freestyle) أو الزحف الأمامي (Front Crawl) هي أسرع
+                        أساليب السباحة الأربعة. تتميز بحركة الذراعين المتناوبة ورفسات
+                        القدمين السريعة مع التنفس الجانبي.
+                    </p>
+
+                    <div class="tip-box">
+                        <h4>💡 لماذا تتعلم السباحة الحرة أولاً؟</h4>
+                        <p>
+                            تُعتبر السباحة الحرة الأكثر كفاءة من حيث استهلاك الطاقة،
+                            مما يجعلها مثالية للمسافات الطويلة والتمارين اليومية.
+                        </p>
+                    </div>
+
+                    <h3 class="mt-4 mb-2">المتطلبات الأساسية:</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.5rem 0; display: flex; align-items: center; gap: 0.75rem;">
+                            <span style="color: var(--success);">✓</span> إتقان الطفو على البطن
+                        </li>
+                        <li style="padding: 0.5rem 0; display: flex; align-items: center; gap: 0.75rem;">
+                            <span style="color: var(--success);">✓</span> القدرة على حبس النفس تحت الماء
+                        </li>
+                        <li style="padding: 0.5rem 0; display: flex; align-items: center; gap: 0.75rem;">
+                            <span style="color: var(--success);">✓</span> إتقان الانزلاق الأمامي
+                        </li>
+                        <li style="padding: 0.5rem 0; display: flex; align-items: center; gap: 0.75rem;">
+                            <span style="color: var(--success);">✓</span> معرفة أساسيات رفسات القدمين
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <img src="../../images/anime_freestyle.png" alt="الوضعية العامة للسباحة الحرة"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 1: Body Position -->
+    <section class="content-section" style="background: linear-gradient(135deg, #f8f9fa, #ffffff);" id="body-position">
+        <div class="container">
+            <div class="content-grid reverse">
+                <div>
+                    <img src="../../images/anime_gliding.png" alt="وضعية الجسم الصحيحة"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);">
+                </div>
+
+                <div>
+                    <div class="step-number">1</div>
+                    <h2>وضعية الجسم (Body Position)</h2>
+                    <p class="mb-3">
+                        وضعية الجسم هي أساس السباحة الفعالة. كلما كان جسمك
+                        أكثر استقامة وأفقية، قلّت مقاومة الماء وزادت سرعتك.
+                    </p>
+
+                    <h3 class="mb-2">النقاط الأساسية:</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li
+                            style="padding: 0.75rem; background: var(--light-bg); border-radius: 10px; margin-bottom: 0.5rem;">
+                            <strong>الرأس:</strong> منخفض، النظر نحو قاع المسبح بزاوية 45 درجة
+                        </li>
+                        <li
+                            style="padding: 0.75rem; background: var(--light-bg); border-radius: 10px; margin-bottom: 0.5rem;">
+                            <strong>الكتفان:</strong> مسترخيان، يدوران مع حركة الذراعين
+                        </li>
+                        <li
+                            style="padding: 0.75rem; background: var(--light-bg); border-radius: 10px; margin-bottom: 0.5rem;">
+                            <strong>الوركان:</strong> قريبان من سطح الماء، لا تدعهما يغوصان
+                        </li>
+                        <li
+                            style="padding: 0.75rem; background: var(--light-bg); border-radius: 10px; margin-bottom: 0.5rem;">
+                            <strong>القدمان:</strong> ممتدتان خلفك، أصابع القدم مشدودة
+                        </li>
+                    </ul>
+
+                    <div class="warning-box">
+                        <h4>⚠️ خطأ شائع</h4>
+                        <p>
+                            رفع الرأس للنظر للأمام يؤدي إلى غوص الوركين والقدمين،
+                            مما يزيد مقاومة الماء ويُبطئ السباحة بشكل كبير.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 2: Arm Stroke -->
+    <section class="content-section" id="arm-stroke">
+        <div class="container">
+            <div class="content-grid">
+                <div>
+                    <div class="step-number">2</div>
+                    <h2>حركة الذراعين (Arm Stroke)</h2>
+                    <p class="mb-3">
+                        حركة الذراعين هي المحرك الرئيسي في السباحة الحرة.
+                        تتكون من أربع مراحل متتالية لكل ذراع.
+                    </p>
+
+                    <h3 class="mb-2">المراحل الأربع:</h3>
+
+                    <div style="display: grid; gap: 1rem; margin-top: 1rem;">
+                        <div
+                            style="padding: 1.25rem; background: linear-gradient(135deg, #e3f2fd, #ffffff); border-radius: 14px; border-right: 4px solid var(--primary);">
+                            <h4 style="color: var(--primary); margin-bottom: 0.5rem;">① الدخول (Entry)</h4>
+                            <p style="margin: 0; font-size: 0.95rem;">
+                                اليد تدخل الماء أمام الكتف مباشرة، الأصابع مضمومة ومائلة
+                                للأسفل بزاوية 45 درجة، الكوع مرفوع.
+                            </p>
+                        </div>
+
+                        <div
+                            style="padding: 1.25rem; background: linear-gradient(135deg, #e8f5e9, #ffffff); border-radius: 14px; border-right: 4px solid var(--success);">
+                            <h4 style="color: var(--success); margin-bottom: 0.5rem;">② السحب (Catch & Pull)</h4>
+                            <p style="margin: 0; font-size: 0.95rem;">
+                                اثنِ الكوع واسحب الماء للخلف بقوة، اليد تمر تحت الجسم
+                                بشكل حرف "S" واسع.
+                            </p>
+                        </div>
+
+                        <div
+                            style="padding: 1.25rem; background: linear-gradient(135deg, #fff3e0, #ffffff); border-radius: 14px; border-right: 4px solid #ff9800;">
+                            <h4 style="color: #ff9800; margin-bottom: 0.5rem;">③ الدفع (Push)</h4>
+                            <p style="margin: 0; font-size: 0.95rem;">
+                                تسريع اليد نحو الفخذ مع مد الكوع بالكامل،
+                                هذه المرحلة توّلد أكبر قوة دفع.
+                            </p>
+                        </div>
+
+                        <div
+                            style="padding: 1.25rem; background: linear-gradient(135deg, #fce4ec, #ffffff); border-radius: 14px; border-right: 4px solid #e91e63;">
+                            <h4 style="color: #e91e63; margin-bottom: 0.5rem;">④ الاسترداد (Recovery)</h4>
+                            <p style="margin: 0; font-size: 0.95rem;">
+                                رفع الكوع عالياً فوق الماء، اليد مسترخية،
+                                تتحرك للأمام استعداداً للدخول مجدداً.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <img src="../../images/anime_arm_stroke.png" alt="مرحلة الدخول والسحب"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);">
+                    <img src="../../images/anime_swimming_race.png" alt="مرحلة الاسترداد"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 3: Kick -->
+    <section class="content-section" style="background: linear-gradient(135deg, #f8f9fa, #ffffff);" id="kick">
+        <div class="container">
+            <div class="content-grid reverse">
+                <div>
+                    <img src="../../images/anime_kick.png" alt="رفسة Flutter Kick الصحيحة"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);">
+                </div>
+
+                <div>
+                    <div class="step-number">3</div>
+                    <h2>الرفسات (Flutter Kick)</h2>
+                    <p class="mb-3">
+                        رفسات Flutter Kick هي رفسات سريعة ومتناوبة للقدمين.
+                        الهدف الرئيسي هو الحفاظ على توازن الجسم وليس فقط الدفع.
+                    </p>
+
+                    <h3 class="mb-2">التقنية الصحيحة:</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li
+                            style="padding: 0.75rem; background: var(--light-bg); border-radius: 10px; margin-bottom: 0.5rem;">
+                            <strong>مصدر الحركة:</strong> الورك وليس الركبة
+                        </li>
+                        <li
+                            style="padding: 0.75rem; background: var(--light-bg); border-radius: 10px; margin-bottom: 0.5rem;">
+                            <strong>الركبتان:</strong> مثنيتان قليلاً فقط (لا تبالغ في الثني)
+                        </li>
+                        <li
+                            style="padding: 0.75rem; background: var(--light-bg); border-radius: 10px; margin-bottom: 0.5rem;">
+                            <strong>القدمان:</strong> أصابع مشدودة للخلف، الكاحل مرن
+                        </li>
+                        <li
+                            style="padding: 0.75rem; background: var(--light-bg); border-radius: 10px; margin-bottom: 0.5rem;">
+                            <strong>السرعة:</strong> سريعة ومنتظمة، 6 رفسات لكل دورة ذراعين
+                        </li>
+                    </ul>
+
+                    <div class="tip-box">
+                        <h4>💡 نصيحة للتحسين</h4>
+                        <p>
+                            تدرب على الرفسات مع لوح طفو (Kickboard) لتعزيز قوة الساقين
+                            والتركيز على التقنية الصحيحة بدون الانشغال بحركة الذراعين.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step 4: Breathing -->
+    <section class="content-section" id="breathing">
+        <div class="container">
+            <div class="content-grid">
+                <div>
+                    <div class="step-number">4</div>
+                    <h2>التنفس (Breathing)</h2>
+                    <p class="mb-3">
+                        التنفس الصحيح هو أصعب جزء في السباحة الحرة للمبتدئين.
+                        السر هو الزفير المستمر تحت الماء والشهيق السريع عند الدوران.
+                    </p>
+
+                    <h3 class="mb-2">خطوات التنفس:</h3>
+
+                    <div style="display: grid; gap: 1rem; margin-top: 1rem;">
+                        <div
+                            style="padding: 1rem; background: var(--light-bg); border-radius: 12px; display: flex; align-items: flex-start; gap: 1rem;">
+                            <span
+                                style="background: var(--primary); color: white; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</span>
+                            <div>
+                                <strong>الزفير المستمر:</strong> أخرج الهواء ببطء من أنفك وفمك
+                                أثناء وجه وجهك في الماء (عمل فقاعات).
+                            </div>
+                        </div>
+
+                        <div
+                            style="padding: 1rem; background: var(--light-bg); border-radius: 12px; display: flex; align-items: flex-start; gap: 1rem;">
+                            <span
+                                style="background: var(--primary); color: white; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</span>
+                            <div>
+                                <strong>الدوران الجانبي:</strong> أدر رأسك مع حركة الجسم
+                                (وليس فقط الرقبة) حتى يخرج فمك من الماء.
+                            </div>
+                        </div>
+
+                        <div
+                            style="padding: 1rem; background: var(--light-bg); border-radius: 12px; display: flex; align-items: flex-start; gap: 1rem;">
+                            <span
+                                style="background: var(--primary); color: white; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</span>
+                            <div>
+                                <strong>الشهيق السريع:</strong> خذ نفساً سريعاً من الفم فقط،
+                                عين واحدة تبقى في الماء.
+                            </div>
+                        </div>
+
+                        <div
+                            style="padding: 1rem; background: var(--light-bg); border-radius: 12px; display: flex; align-items: flex-start; gap: 1rem;">
+                            <span
+                                style="background: var(--primary); color: white; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">4</span>
+                            <div>
+                                <strong>العودة:</strong> أعد وجهك للماء فوراً وابدأ الزفير
+                                من جديد دون توقف.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="warning-box" style="margin-top: 1.5rem;">
+                        <h4>⚠️ نصيحة مهمة</h4>
+                        <p>
+                            لا ترفع رأسك للأمام للتنفس! هذا سيؤدي لغوص جسمك.
+                            الدوران الجانبي فقط هو الطريقة الصحيحة.
+                        </p>
+                    </div>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <img src="../../images/anime_breathing.png" alt="وضعية التنفس الجانبي"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);">
+                    <img src="../../images/anime_bubbles.png" alt="الزفير تحت الماء"
+                        style="width:100%; border-radius:20px; box-shadow:var(--shadow);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Common Mistakes Section -->
+    <section class="content-section" style="background: linear-gradient(135deg, #ffebee, #ffffff);" id="mistakes">
+        <div class="container">
+            <div class="section-header">
+                <h2>❌ الأخطاء الشائعة وكيفية تصحيحها</h2>
+                <p>تجنب هذه الأخطاء للسباحة بشكل أسرع وأكثر كفاءة</p>
+            </div>
+
+            <div class="category-grid">
+                <div class="category-card" style="border-top: 4px solid #f44336;">
+                    <div class="category-icon" style="background: #ffebee;">❌</div>
+                    <h3>رأس مرفوع كثيراً</h3>
+                    <p style="color: #c62828; font-weight: 500;">
+                        <strong>المشكلة:</strong> غوص الوركين والقدمين، زيادة المقاومة
+                    </p>
+                    <div class="tip-box" style="background: #e8f5e9; border-color: #4caf50;">
+                        <h4 style="color: #2e7d32;">✅ الحل</h4>
+                        <p>انظر لأسفل بزاوية 45 درجة، تخيل أن هناك كرة تنس بين ذقنك وصدرك.</p>
+                    </div>
+                </div>
+
+                <div class="category-card" style="border-top: 4px solid #f44336;">
+                    <div class="category-icon" style="background: #ffebee;">❌</div>
+                    <h3>ذراع مستقيمة أثناء السحب</h3>
+                    <p style="color: #c62828; font-weight: 500;">
+                        <strong>المشكلة:</strong> قوة سحب ضعيفة، إجهاد الكتف
+                    </p>
+                    <div class="tip-box" style="background: #e8f5e9; border-color: #4caf50;">
+                        <h4 style="color: #2e7d32;">✅ الحل</h4>
+                        <p>اثنِ الكوع بزاوية 90 درجة أثناء السحب، كأنك تسحب نفسك فوق حائط.</p>
+                    </div>
+                </div>
+
+                <div class="category-card" style="border-top: 4px solid #f44336;">
+                    <div class="category-icon" style="background: #ffebee;">❌</div>
+                    <h3>رفسات من الركبة</h3>
+                    <p style="color: #c62828; font-weight: 500;">
+                        <strong>المشكلة:</strong> رفسات غير فعالة، استهلاك طاقة زائد
+                    </p>
+                    <div class="tip-box" style="background: #e8f5e9; border-color: #4caf50;">
+                        <h4 style="color: #2e7d32;">✅ الحل</h4>
+                        <p>ابدأ الحركة من الورك، الركبة تنثني قليلاً بشكل طبيعي فقط.</p>
+                    </div>
+                </div>
+
+                <div class="category-card" style="border-top: 4px solid #f44336;">
+                    <div class="category-icon" style="background: #ffebee;">❌</div>
+                    <h3>حبس النفس تحت الماء</h3>
+                    <p style="color: #c62828; font-weight: 500;">
+                        <strong>المشكلة:</strong> نفاد الأكسجين، تنفس متقطع
+                    </p>
+                    <div class="tip-box" style="background: #e8f5e9; border-color: #4caf50;">
+                        <h4 style="color: #2e7d32;">✅ الحل</h4>
+                        <p>أخرج الهواء باستمرار (فقاعات) حتى لحظة رفع الرأس للشهيق.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Drills Section -->
+    <section class="content-section" id="drills">
+        <div class="container">
+            <div class="section-header">
+                <h2>🎯 تمارين للتحسين</h2>
+                <p>تمارين مركزة لتحسين كل جزء من تقنية السباحة الحرة</p>
+            </div>
+
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon">🏊‍♂️</div>
+                    <h3>تمرين Catch-Up</h3>
+                    <p>
+                        انتظر حتى تلمس اليد الأولى اليد الثانية قبل البدء
+                        بالسحب. يُحسّن التوقيت والتنسيق.
+                    </p>
+                    <img src="../../images/anime_catchup_drill.png" alt="تمرين Catch-Up"
+                        style="width:100%; border-radius:12px; margin-top:1rem;">
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🦵</div>
+                    <h3>تمرين لوح الطفو</h3>
+                    <p>
+                        أمسك اللوح بيديك وركز على رفسات القدمين فقط.
+                        يُقوي الساقين ويُحسّن تقنية الرفس.
+                    </p>
+                    <img src="../../images/anime_kickboard.png" alt="التمرين بلوح الطفو"
+                        style="width:100%; border-radius:12px; margin-top:1rem;">
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">💨</div>
+                    <h3>تمرين 3-3-3 للتنفس</h3>
+                    <p>
+                        تنفس كل 3 ضربات ذراع، ثم بدّل الجهة.
+                        يُحسّن التنفس الثنائي والتوازن.
+                    </p>
+                    <img src="../../images/anime_breathing.png" alt="التنفس الثنائي"
+                        style="width:100%; border-radius:12px; margin-top:1rem;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Steps CTA -->
+    <section class="content-section"
+        style="background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; margin-bottom: 1rem;">🎉 أحسنت! أنت جاهز للتطبيق</h2>
+            <p style="color: rgba(255,255,255,0.9); max-width: 600px; margin: 0 auto 2rem;">
+                الآن بعد أن تعلمت أساسيات السباحة الحرة، حان وقت التطبيق العملي.
+                تذكر: الممارسة المنتظمة هي مفتاح الإتقان!
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="advanced.html#backstroke" class="btn btn-accent">
+                    🔙 تعلم سباحة الظهر
+                </a>
+                <a href="../../index.html" class="btn btn-secondary" style="background: white;">
+                    🏠 العودة للرئيسية
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>🏊 تعلم السباحة</h4>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 1rem;">
+                        موقع تعليمي غير ربحي مخصص لنشر ثقافة
+                        السباحة والسلامة المائية.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>قسم السباحين</h4>
+                    <ul class="footer-links">
+                        <li><a href="beginner.html">المستوى المبتدئ</a></li>
+                        <li><a href="intermediate.html">المستوى المتوسط</a></li>
+                        <li><a href="advanced.html">المستوى المتقدم</a></li>
+                        <li><a href="freestyle.html">السباحة الحرة</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>قسم المدربين</h4>
+                    <ul class="footer-links">
+                        <li><a href="../coaches/toddlers.html">تدريب الأطفال (3-6)</a></li>
+                        <li><a href="../coaches/youth.html">تدريب الشباب (7-15)</a></li>
+                        <li><a href="../coaches/adults.html">تدريب البالغين (18+)</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>صندوق الأدوات</h4>
+                    <ul class="footer-links">
+                        <li><a href="../toolkit/class-planning.html">تخطيط الحصص</a></li>
+                        <li><a href="../toolkit/body-language.html">لغة الجسد</a></li>
+                        <li><a href="../toolkit/first-aid.html">الإسعافات الأولية</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    🏊 موقع تعلم السباحة - مشروع تعليمي غير ربحي
+                    <br>
+                    السلامة أولاً - تعلم بأمان، سبح بثقة
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function (e) {
+            const navMenu = document.getElementById('navMenu');
+            const navToggle = document.getElementById('navToggle');
+
+            if (!navMenu.contains(e.target) && !navToggle.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الإسعافات الأولية | تعلم السباحة</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../../index.html" class="nav-logo"><span>🏊</span> تعلم السباحة</a>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="../../index.html" class="nav-link">الرئيسية</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link active">صندوق الأدوات ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="class-planning.html" class="dropdown-item">📋 تخطيط الحصص</a></li>
+                        <li><a href="body-language.html" class="dropdown-item">🤝 لغة الجسد</a></li>
+                        <li><a href="first-aid.html" class="dropdown-item">🩹 الإسعافات</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="nav-toggle" onclick="document.getElementById('navMenu').classList.toggle('active')">
+                <span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <header class="page-header" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">
+        <div class="container">
+            <nav class="breadcrumb"><a href="../../index.html">الرئيسية</a> <span>›</span> <span>الإسعافات
+                    الأولية</span></nav>
+            <h1>🩹 الإسعافات الأولية المائية</h1>
+            <p>معلومات حيوية لكل مدرب سباحة - قد تُنقذ حياة!</p>
+        </div>
+    </header>
+
+    <section class="safety-section">
+        <div class="container">
+            <div class="warning-box" style="max-width: 800px; margin: 0 auto; font-size: 1.1rem;">
+                <h4 style="font-size: 1.5rem;">⚠️ تنبيه هام جداً</h4>
+                <p>
+                    هذه المعلومات للتوعية فقط ولا تُغني عن التدريب الرسمي على الإسعافات الأولية.
+                    <strong>ننصح بشدة بالحصول على شهادة معتمدة في الإسعافات الأولية وإنعاش القلب والرئتين
+                        (CPR).</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>🆘 حالات الطوارئ الشائعة</h2>
+            </div>
+
+            <div style="display: grid; gap: 2rem;">
+                <!-- Drowning -->
+                <div class="category-card" style="border-right: 5px solid #e74c3c;">
+                    <h3 style="color: #e74c3c;">🌊 الغرق أو شبه الغرق</h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1rem;">
+                        <div>
+                            <h4>علامات التحذير:</h4>
+                            <ul style="padding-right: 1.25rem;">
+                                <li>رأس منخفض في الماء، فم عند مستوى السطح</li>
+                                <li>عيون زجاجية أو مغلقة</li>
+                                <li>عدم القدرة على طلب المساعدة</li>
+                                <li>حركات عشوائية بدون تقدم</li>
+                                <li>جسم عمودي بدون ركل</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>الاستجابة:</h4>
+                            <ol style="padding-right: 1.25rem;">
+                                <li><strong>لا تقفز!</strong> استخدم أداة الإنقاذ</li>
+                                <li>اتصل بالطوارئ فوراً (911/997)</li>
+                                <li>أخرج الشخص من الماء بأمان</li>
+                                <li>افحص التنفس والنبض</li>
+                                <li>ابدأ CPR إذا لزم الأمر</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cramps -->
+                <div class="category-card" style="border-right: 5px solid #f39c12;">
+                    <h3 style="color: #f39c12;">💪 التشنج العضلي</h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1rem;">
+                        <div>
+                            <h4>العلامات:</h4>
+                            <ul style="padding-right: 1.25rem;">
+                                <li>ألم مفاجئ وحاد في العضلة</li>
+                                <li>تصلب العضلة</li>
+                                <li>عدم القدرة على تحريك الطرف</li>
+                                <li>عادة في الساق أو القدم</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>العلاج:</h4>
+                            <ol style="padding-right: 1.25rem;">
+                                <li>توقف عن السباحة فوراً</li>
+                                <li>اطفُ على ظهرك</li>
+                                <li>مدّد العضلة برفق</li>
+                                <li>اشرب ماءً - قد يكون جفاف</li>
+                                <li>دلّك العضلة بلطف</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hypothermia -->
+                <div class="category-card" style="border-right: 5px solid #3498db;">
+                    <h3 style="color: #3498db;">🥶 انخفاض حرارة الجسم</h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1rem;">
+                        <div>
+                            <h4>العلامات:</h4>
+                            <ul style="padding-right: 1.25rem;">
+                                <li>الارتجاف الشديد</li>
+                                <li>شفاه زرقاء أو بنفسجية</li>
+                                <li>بطء الكلام والحركة</li>
+                                <li>الارتباك والنعاس</li>
+                                <li>جلد شاحب وبارد</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>العلاج:</h4>
+                            <ol style="padding-right: 1.25rem;">
+                                <li>أخرج الشخص من الماء</li>
+                                <li>أزل الملابس المبللة</li>
+                                <li>غطِّه ببطانيات جافة</li>
+                                <li>أعطِه مشروباً دافئاً (ليس ساخناً)</li>
+                                <li>اطلب المساعدة الطبية</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" style="background: linear-gradient(135deg, #f8f9fa, #fff);">
+        <div class="container">
+            <h2 class="text-center mb-4">❤️ خطوات CPR الأساسية</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; text-align: center;">
+                    <div class="category-card">
+                        <div style="font-size: 3rem; margin-bottom: 1rem; color: #e74c3c;">C</div>
+                        <h3>Compressions</h3>
+                        <p><strong>30 ضغطة</strong> على منتصف الصدر بعمق 5 سم وسرعة 100-120/دقيقة</p>
+                    </div>
+                    <div class="category-card">
+                        <div style="font-size: 3rem; margin-bottom: 1rem; color: #f39c12;">A</div>
+                        <h3>Airway</h3>
+                        <p><strong>افتح مجرى الهواء</strong> بإمالة الرأس للخلف ورفع الذقن</p>
+                    </div>
+                    <div class="category-card">
+                        <div style="font-size: 3rem; margin-bottom: 1rem; color: #3498db;">B</div>
+                        <h3>Breathing</h3>
+                        <p><strong>نفختان إنقاذ</strong> لمدة ثانية لكل نفخة حتى يرتفع الصدر</p>
+                    </div>
+                </div>
+                <div class="tip-box" style="margin-top: 2rem; text-align: center;">
+                    <h4>💡 تذكر النسبة</h4>
+                    <p style="font-size: 1.5rem; font-weight: 700; color: var(--primary);">30 ضغطة : 2 نفخة</p>
+                    <p>استمر حتى وصول المسعفين أو عودة التنفس</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <h2 class="text-center mb-4">📦 محتويات صندوق الإسعافات الأساسي</h2>
+            <div class="category-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div
+                    style="padding: 1.5rem; background: var(--white); border-radius: 16px; box-shadow: var(--shadow); text-align: center;">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🩹</div>
+                    <strong>ضمادات ولصقات</strong>
+                </div>
+                <div
+                    style="padding: 1.5rem; background: var(--white); border-radius: 16px; box-shadow: var(--shadow); text-align: center;">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🧴</div>
+                    <strong>مطهر جروح</strong>
+                </div>
+                <div
+                    style="padding: 1.5rem; background: var(--white); border-radius: 16px; box-shadow: var(--shadow); text-align: center;">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🧤</div>
+                    <strong>قفازات طبية</strong>
+                </div>
+                <div
+                    style="padding: 1.5rem; background: var(--white); border-radius: 16px; box-shadow: var(--shadow); text-align: center;">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🌡️</div>
+                    <strong>ميزان حرارة</strong>
+                </div>
+                <div
+                    style="padding: 1.5rem; background: var(--white); border-radius: 16px; box-shadow: var(--shadow); text-align: center;">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">✂️</div>
+                    <strong>مقص طبي</strong>
+                </div>
+                <div
+                    style="padding: 1.5rem; background: var(--white); border-radius: 16px; box-shadow: var(--shadow); text-align: center;">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🧊</div>
+                    <strong>كمادات باردة</strong>
+                </div>
+                <div
+                    style="padding: 1.5rem; background: var(--white); border-radius: 16px; box-shadow: var(--shadow); text-align: center;">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">😷</div>
+                    <strong>قناع CPR</strong>
+                </div>
+                <div
+                    style="padding: 1.5rem; background: var(--white); border-radius: 16px; box-shadow: var(--shadow); text-align: center;">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">📞</div>
+                    <strong>أرقام الطوارئ</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section"
+        style="background: linear-gradient(135deg, #e74c3c, #c0392b); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white;">📞 أرقام الطوارئ</h2>
+            <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                <div style="padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 16px;">
+                    <div style="font-size: 3rem; font-weight: 800;">911</div>
+                    <p>الطوارئ العامة</p>
+                </div>
+                <div style="padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 16px;">
+                    <div style="font-size: 3rem; font-weight: 800;">997</div>
+                    <p>الإسعاف (السعودية)</p>
+                </div>
+                <div style="padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 16px;">
+                    <div style="font-size: 3rem; font-weight: 800;">123</div>
+                    <p>الإسعاف (مصر)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>🏊 تعلم السباحة - السلامة أولاً ❤️</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

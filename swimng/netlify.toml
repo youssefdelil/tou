@@ -1,0 +1,40 @@
+# Netlify Configuration for Swimming Education Website
+# موقع تعلم السباحة
+
+[build]
+  # No build command needed - static HTML/CSS site
+  publish = "."
+
+# Headers for better performance and security
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+
+# Cache static assets
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+# Redirects for clean URLs (optional)
+[[redirects]]
+  from = "/swimmers"
+  to = "/pages/swimmers/beginner.html"
+  status = 302
+
+[[redirects]]
+  from = "/coaches"
+  to = "/pages/coaches/toddlers.html"
+  status = 302
+
+[[redirects]]
+  from = "/toolkit"
+  to = "/pages/toolkit/class-planning.html"
+  status = 302

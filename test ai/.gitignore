@@ -1,0 +1,60 @@
+# Compiled executables
+*.exe
+*.out
+chaotic_system
+comparison_example
+
+# Object files
+*.o
+*.obj
+
+# Output data files
+*.csv
+chaotic_system_output.csv
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build directories
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Keep example output (optional)
+# !example_output.csv
+# !example_trajectory.png

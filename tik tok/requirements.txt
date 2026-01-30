@@ -1,0 +1,27 @@
+# AI APIs
+google-genai>=0.8.0          # Gemini & Veo API
+google-generativeai          # Gemini Pro
+elevenlabs                   # Voice generation
+
+# Social Media
+tweepy                       # Twitter API
+TikTokApi                   # TikTok (optional)
+
+# Video & Image Processing
+moviepy                      # Video editing
+pillow                       # Image processing
+opencv-python               # Advanced video processing
+imageio[ffmpeg]             # Video I/O
+numpy                        # Numerical operations
+
+# Web & Scraping
+playwright                   # Browser automation
+requests                     # HTTP requests
+beautifulsoup4              # Web scraping (backup for Twitter)
+
+# UI & Utilities
+customtkinter               # Modern UI
+python-dotenv               # Environment variables
+schedule                    # Task scheduling
+plyer                       # Notifications (cross-platform)
+pytz                        # Timezone handling

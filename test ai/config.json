@@ -1,0 +1,118 @@
+{
+    "simulation": {
+        "description": "Chaotic Double Pendulum with Fluid Dynamics Configuration",
+        "description_ar": "إعدادات محاكاة البندول المزدوج الفوضوي مع ديناميكا الموائع",
+        "initial_conditions": {
+            "theta1_degrees": 90.0,
+            "theta2_degrees": 90.0,
+            "omega1_rad_per_sec": 0.0,
+            "omega2_rad_per_sec": 0.0,
+            "comment": "Initial angles in degrees, angular velocities in rad/s"
+        },
+        "time_parameters": {
+            "time_step_dt": 0.001,
+            "total_time_seconds": 20.0,
+            "output_interval": 100,
+            "comment": "Smaller dt = more accurate but slower"
+        },
+        "pendulum_parameters": {
+            "mass1_kg": 1.0,
+            "mass2_kg": 1.0,
+            "length1_m": 1.0,
+            "length2_m": 1.0,
+            "gravity_m_per_s2": 9.81,
+            "comment": "Physical properties of the double pendulum"
+        },
+        "fluid_dynamics": {
+            "air_density_kg_per_m3": 1.225,
+            "drag_coefficient": 0.47,
+            "cross_sectional_area_m2": 0.01,
+            "dynamic_viscosity_pa_s": 1.81e-5,
+            "comment": "Default values are for air at sea level. For water: rho=1000, mu=1e-3"
+        },
+        "numerical_methods": {
+            "integration_method": "RK4",
+            "use_kahan_summation": true,
+            "use_angle_normalization": true,
+            "epsilon": 1e-15,
+            "comment": "Floating point error handling settings"
+        },
+        "output": {
+            "csv_filename": "chaotic_system_output.csv",
+            "print_to_console": true,
+            "console_output_interval": 1000,
+            "save_precision_digits": 15
+        }
+    },
+    "presets": {
+        "default": {
+            "description": "Standard air environment, 90° start",
+            "theta1": 90,
+            "theta2": 90,
+            "dt": 0.001,
+            "time": 20
+        },
+        "sensitive_test": {
+            "description": "Test sensitivity to initial conditions",
+            "theta1": 90.0000001,
+            "theta2": 90,
+            "dt": 0.001,
+            "time": 20,
+            "comment": "Compare with default to see chaos!"
+        },
+        "water_environment": {
+            "description": "Simulation in water instead of air",
+            "theta1": 90,
+            "theta2": 90,
+            "dt": 0.001,
+            "time": 20,
+            "rho": 1000.0,
+            "mu": 0.001,
+            "comment": "Much slower motion due to higher drag"
+        },
+        "high_precision": {
+            "description": "Maximum precision, slower execution",
+            "theta1": 90,
+            "theta2": 90,
+            "dt": 0.0001,
+            "time": 10,
+            "comment": "10x smaller time step for higher accuracy"
+        },
+        "fast_test": {
+            "description": "Quick test with lower precision",
+            "theta1": 90,
+            "theta2": 90,
+            "dt": 0.01,
+            "time": 5,
+            "comment": "Fast execution for testing"
+        },
+        "extreme_chaos": {
+            "description": "Highly chaotic initial conditions",
+            "theta1": 180,
+            "theta2": 0,
+            "dt": 0.001,
+            "time": 30,
+            "comment": "Starts upside down, very chaotic!"
+        }
+    },
+    "visualization": {
+        "generate_plots": true,
+        "plot_types": [
+            "summary_analysis",
+            "trajectory",
+            "phase_space",
+            "energy_conservation",
+            "angular_velocities",
+            "angles"
+        ],
+        "image_dpi": 300,
+        "image_format": "png"
+    },
+    "notes": {
+        "angle_units": "Degrees in config, converted to radians in code",
+        "energy_drift": "Should be < 0.01% for good accuracy",
+        "chaos_indicator": "Small changes in initial conditions lead to vastly different trajectories",
+        "recommended_dt": "0.001 for balance between speed and accuracy",
+        "fluid_effects": "Higher rho and mu = more damping = slower motion"
+    }
+}

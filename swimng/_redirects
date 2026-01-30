@@ -1,0 +1,3 @@
+# Netlify Redirects
+# Handle 404 errors - redirect to home page
+/*    /index.html   404
